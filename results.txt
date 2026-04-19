@@ -1,0 +1,15 @@
+=== MPI Parallel Numerical Integration Results ===
+
+Function  : sin(x)
+Interval  : [0.000000, 3.141593]
+Steps (n) : 1000000
+Processes : 1
+
+--- Results ---
+Trapezoid (parallel) : 1.999999999998407 (error: 1.59e-12)
+Simpson   (parallel) : 2.000000000000023 (error: 2.26e-14)
+Analytical           : 2.000000000000000
+
+--- Timing ---
+Trapezoid parallel: 0.068315 s | seq: 0.044114 s | Speedup: 0.65x
+Simpson   parallel: 0.051898 s | seq: 0.059003 s | Speedup: 1.14x
